@@ -1,5 +1,10 @@
 #### [Home](https://github.com/untwisted/websnake/wiki)
 #### [Get Method](https://github.com/untwisted/websnake/Get-Method.md)
+#### [Request Headers](https://github.com/untwisted/websnake/Request-Headers.md)
+#### [Response Headers](https://github.com/untwisted/websnake/Response-Headers.md)
+#### [Response Encoding](https://github.com/untwisted/websnake/Response-Encoding.md)
+#### [Request Query](https://github.com/untwisted/websnake/Request-query.md)
+#### [Response Size](https://github.com/untwisted/websnake/Response-Size.md)
 #### [Post Method](https://github.com/untwisted/websnake/Post-Method.md)
 #### [Put Method](https://github.com/untwisted/websnake/Put-Method.md)
 #### [Delete Method](https://github.com/untwisted/websnake/Delete-Method.md)
@@ -7,8 +12,3 @@
 #### [Basic Authentication](https://github.com/untwisted/websnake/Basic-Authentication.md)
 #### [Token Authentication](https://github.com/untwisted/websnake/Token-Authentication.md)
 #### [RequestPool Class](https://github.com/untwisted/websnake/RequestPool-Class.md)
-
-
-
-
-
