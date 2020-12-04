@@ -1,6 +1,6 @@
 Welcome to the websnake wiki!
 
-Websnake is a Web requests a tool to make life easier when handling more complex scenaries
+Websnake is a Web requests tool to make life easier when handling more complex scenaries
 when fetching content from the Web.
 
 It is built on top of Untwisted Framework thus it takes some advantages of Untwisted event driven design.
