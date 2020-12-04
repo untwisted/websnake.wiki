@@ -1,4 +1,4 @@
-The headers that are sent through a request are merely dictionaries holding pairs with 
+The headers that are sent through a request are inside a dictionary holding pairs with 
 a field and a value. There is a dictionary that holds default headers for requests. 
 
 ~~~python
