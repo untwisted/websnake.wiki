@@ -18,3 +18,18 @@ def handle_done(request, response):
 
 The Response.headers attribute is not a dictionary despite of it using a dictionary internally to hold
 the pairs of fields and values.
+
+It is also important to mention that both calls below would return the same value. It is case insensitive.
+
+1)
+
+~~~python
+response.headers.get('CONTENT_LENGTH')
+~~~
+
+2)
+
+~~~python
+response.headers.get('CONTENT_length')
+
+~~~
